@@ -108,7 +108,7 @@ En dusuk ortalama bekleme: SJF (3.00 saniye)
 
 ## Katkıda Bulunanlar
 
-- **Üye 1:** [Ad Soyad] — `sistemiSifirla`, `ganttEkle`, `fcfs`
-- **Üye 2:** [Ad Soyad] — `sjf`, `ganttYazdir`
-- **Üye 3:** [Ad Soyad] — `roundRobin`, `sonuclariYazdir`
+- **Muhammed Taha Kılıç — `sistemiSifirla`, `ganttEkle`, `fcfs`
+- **Melikşah Talha Akdağ — `sjf`, `ganttYazdir`
+- **Salih Gültekin — `roundRobin`, `sonuclariYazdir`
 - **Ortak:** `main`, `karsilastir`
